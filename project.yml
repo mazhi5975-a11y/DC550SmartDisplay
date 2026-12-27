@@ -1,0 +1,25 @@
+name: DC550SmartDisplay
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "27.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "27.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: "DC550 Smart Display"
+    INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait"
+targets:
+  DC550SmartDisplay:
+    type: application
+    platform: iOS
+    sources:
+      - path: DC550SmartDisplay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.DC550SmartDisplay
+        PRODUCT_NAME: "DC550SmartDisplay"
+        SWIFT_EMIT_LOC_STRINGS: YES
